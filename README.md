@@ -1,11 +1,11 @@
 # <img width="24" height="24" alt="activity" src="https://github.com/user-attachments/assets/1bb2c724-c477-4ba4-b940-f7624de3f655" /> Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#10](https://github.com/serhii-chernenko/vercel-agent-foundations-certification/pull/10) in [serhii-chernenko/vercel-agent-foundations-certification](https://github.com/serhii-chernenko/vercel-agent-foundations-certification)
-2. 🔒 Closed issue [#1260](https://github.com/besidka/besidka/issues/1260) in [besidka/besidka](https://github.com/besidka/besidka)
-3. 🎉 Merged PR [#1263](https://github.com/besidka/besidka/pull/1263) in [besidka/besidka](https://github.com/besidka/besidka)
-4. 🎉 Merged PR [#9](https://github.com/serhii-chernenko/vercel-agent-foundations-certification/pull/9) in [serhii-chernenko/vercel-agent-foundations-certification](https://github.com/serhii-chernenko/vercel-agent-foundations-certification)
-5. 💪 Opened PR [#9](https://github.com/serhii-chernenko/vercel-agent-foundations-certification/pull/9) in [serhii-chernenko/vercel-agent-foundations-certification](https://github.com/serhii-chernenko/vercel-agent-foundations-certification)
+1. ℹ️ Assigned PR [#1285](https://github.com/besidka/besidka/pull/1285) in [besidka/besidka](https://github.com/besidka/besidka)
+2. 💪 Opened PR [#1285](https://github.com/besidka/besidka/pull/1285) in [besidka/besidka](https://github.com/besidka/besidka)
+3. ℹ️ Labeled issue [#1284](https://github.com/besidka/besidka/issues/1284) in [besidka/besidka](https://github.com/besidka/besidka)
+4. ❗ Opened issue [#1284](https://github.com/besidka/besidka/issues/1284) in [besidka/besidka](https://github.com/besidka/besidka)
+5. ℹ️ Labeled issue [#1283](https://github.com/besidka/besidka/issues/1283) in [besidka/besidka](https://github.com/besidka/besidka)
 <!--END_SECTION:activity-->
 
 # <img width="24" height="24" alt="link" src="https://github.com/user-attachments/assets/3c6f8cb0-02fb-4623-b214-aaa9a2532274" /> Links
