@@ -1,11 +1,11 @@
 # <img width="24" height="24" alt="activity" src="https://github.com/user-attachments/assets/1bb2c724-c477-4ba4-b940-f7624de3f655" /> Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned PR [#1382](https://github.com/besidka/besidka/pull/1382) in [besidka/besidka](https://github.com/besidka/besidka)
-2. 💪 Opened PR [#1382](https://github.com/besidka/besidka/pull/1382) in [besidka/besidka](https://github.com/besidka/besidka)
-3. ❗ Opened issue [#1381](https://github.com/besidka/besidka/issues/1381) in [besidka/besidka](https://github.com/besidka/besidka)
-4. ℹ️ Assigned issue [#1376](https://github.com/besidka/besidka/issues/1376) in [besidka/besidka](https://github.com/besidka/besidka)
-5. ❗ Opened issue [#1380](https://github.com/besidka/besidka/issues/1380) in [besidka/besidka](https://github.com/besidka/besidka)
+1. ℹ️ Labeled issue [#1408](https://github.com/besidka/besidka/issues/1408) in [besidka/besidka](https://github.com/besidka/besidka)
+2. ❗ Opened issue [#1408](https://github.com/besidka/besidka/issues/1408) in [besidka/besidka](https://github.com/besidka/besidka)
+3. ℹ️ Labeled issue [#1407](https://github.com/besidka/besidka/issues/1407) in [besidka/besidka](https://github.com/besidka/besidka)
+4. ❗ Opened issue [#1407](https://github.com/besidka/besidka/issues/1407) in [besidka/besidka](https://github.com/besidka/besidka)
+5. 🔒 Closed issue [#1405](https://github.com/besidka/besidka/issues/1405) in [besidka/besidka](https://github.com/besidka/besidka)
 <!--END_SECTION:activity-->
 
 # <img width="24" height="24" alt="link" src="https://github.com/user-attachments/assets/3c6f8cb0-02fb-4623-b214-aaa9a2532274" /> Links
