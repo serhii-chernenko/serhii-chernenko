@@ -219,6 +219,20 @@
                 <strong>Vercel Certified Solution Partner<br/>Vercel Foundations</strong>
             </td>
         </tr>
+        <tr align="center">
+                <td width="50%">
+                    <a href="https://www.credly.com/badges/7a0d26db-ab6e-4a2d-8528-36d4e8736974/public_url">
+                        <img width="900" height="900" alt="agent-foundations-certification" src="https://github.com/user-attachments/assets/cd8b8caf-d386-44cb-97c4-d6fd68259cfa" />
+                    </a>
+                </td>
+                <td width="50%">&nbsp;</td>
+            </tr>
+        <tr align="center">
+                <td width="50%">
+                    <strong>Vercel Certified Engineer<br/>Agent Foundations</strong>
+                </td>
+            <td width="50%">&nbsp;</td>
+        </tr>
     </tbody>
 </table>
 
